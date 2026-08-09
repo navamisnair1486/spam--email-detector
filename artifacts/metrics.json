@@ -1,0 +1,37 @@
+{
+  "best_model": "linear_svm",
+  "results": {
+    "logistic_regression": {
+      "cv_f1_mean": 0.8139,
+      "cv_f1_std": 0.0337,
+      "test_accuracy": 0.972,
+      "test_precision": 0.9474,
+      "test_recall": 0.8244,
+      "test_f1": 0.8816
+    },
+    "linear_svm": {
+      "cv_f1_mean": 0.9431,
+      "cv_f1_std": 0.005,
+      "test_accuracy": 0.9836,
+      "test_precision": 0.9453,
+      "test_recall": 0.9237,
+      "test_f1": 0.9344
+    },
+    "random_forest": {
+      "cv_f1_mean": 0.9146,
+      "cv_f1_std": 0.0132,
+      "test_accuracy": 0.9768,
+      "test_precision": 0.9735,
+      "test_recall": 0.8397,
+      "test_f1": 0.9016
+    },
+    "naive_bayes": {
+      "cv_f1_mean": 0.8935,
+      "cv_f1_std": 0.0311,
+      "test_accuracy": 0.97,
+      "test_precision": 0.9808,
+      "test_recall": 0.7786,
+      "test_f1": 0.8681
+    }
+  }
+}
